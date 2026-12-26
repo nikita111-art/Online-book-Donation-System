@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Donation Form | Online Book Donation</title>
+  <link rel="stylesheet" href="donatefrom.css">
+</head>
+<body>
+  <div class="video-background">
+    <video autoplay muted loop id="bg-video">
+        <source src="video.mp4.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</div>
+
+
+  <div class="form-container">
+    <form class="donation-form" action="backend.php" method="post">
+      <!-- Hidden field for Donation ID (used for updating records) -->
+      <input type="hidden" name="donation_id" id="donation_id">
+
+      <!-- Left side: Book Information -->
+      <div class="form-section left">
+        <h2>Book Information</h2>
+        <label for="book-title">Book Title</label>
+        <input type="text" id="book-title" name="book_name" required>
+        
+        <label for="book-author">Author</label>
+        <input type="text" id="book-author" name="author" required>
+        
+        <label for="book-condition">Book Condition</label>
+        <select id="book-condition" name="condition">
+          <option value="new">New</option>
+          <option value="gently-used">Gently Used</option>
+          <option value="worn-out">Worn Out</option>
+        </select>
+
+        <label for="book-quantity">Quantity</label>
+        <input type="number" id="book-quantity" name="quantity" required min="1" max="100">
+
+        <div class="submit-btn-container">
+          <button type="submit" class="submit-btn" id="submit-button" name="donate_book">Donate</button>
+        </div>
+      </div>
+      
+      <!-- Right side: Donor Information -->
+      <div class="form-section right">
+        <h2>Donor Information</h2>
+        <label for="donor-name">Name</label>
+        <input type="text" id="donor-name" name="donor_name" required>
+        
+        <label for="donor-email">Email</label>
+        <input type="email" id="donor-email" name="donor_email" required>
+        
+        <label for="donor-phone">Phone</label>
+        <input type="tel" id="donor-phone" name="donor_phone" required>
+        
+        <label for="donor-address">Address</label>
+        <textarea id="donor-address" name="location" required rows="4" placeholder="Enter your address"></textarea>
+      </div>
+     
+      <!-- Submit Button -->
+      
+    </form>
+  </div>
+
+  <!-- JavaScript to Load Data for Editing -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const urlParams = new URLSearchParams(window.location.search);
+        const donationId = urlParams.get("id");
+
+        if (donationId) {
+            fetch(`fetch_donation.php?id=${donationId}`)
+                .then(response => response.json())
+                .then(data => {
+                    if (data.error) {
+                        console.error("Error fetching data:", data.error);
+                        return;
+                    }
+
+                    document.getElementById("donation_id").value = data.id;
+                    document.getElementById("book-title").value = data.book_name;
+                    document.getElementById("book-author").value = data.author;
+                    document.getElementById("book-condition").value = data.condition;
+                    document.getElementById("book-quantity").value = data.quantity;
+                    document.getElementById("donor-name").value = data.donor_name;
+                    document.getElementById("donor-email").value = data.donor_email;
+                    document.getElementById("donor-phone").value = data.donor_phone;
+                    document.getElementById("donor-address").value = data.location;
+
+                    // Change submit button text to "Update"
+                    document.getElementById("submit-button").innerText = "Update Donation";
+                })
+                .catch(error => console.error("Error fetching data:", error));
+        }
+    });
+  
+    // Toggle dropdown menu on button click
+    function toggleDropdown() {
+        document.getElementById("dropdownMenu").classList.toggle("show");
+    }
+
+    // Close dropdown if clicked outside
+    window.onclick = function(event) {
+        if (!event.target.matches('.dropbtn')) {
+            var dropdown = document.getElementById("dropdownMenu");
+            if (dropdown.classList.contains('show')) {
+                dropdown.classList.remove('show');
+            }
+        }
+    }
+</script>
+
+</body>
+</html>

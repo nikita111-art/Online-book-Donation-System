@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body {
+    margin: 0 100px;
+    background-image: url('img.webp'); /* Ensure this path is correct */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #fff;
+    height: 100%;
+    
+}
+
+.form-box{
+    width: 310px;
+    height: 400px;
+    position: relative;                                                            /*for form box of login*/
+    margin-right: 70%;
+    margin-top: 10%;
+ 
+    box-shadow: 11px 15px 20px rgba(0, 0, 0, 5);
+    border-radius: 5px;
+    padding:5px;
+    overflow: hidden;
+    backdrop-filter: bright(50%);
+    
+}
+.button-box{
+    width: 220px;
+    margin: 30px auto;
+    position: relative;                                                            /*for color under the log in and register btn*/
+    box-shadow:0px 0px 8px 4px #4B2E1F;
+    border-radius: 30px;
+
+
+}
+.toggle-btn{
+    padding: 10px 30px;
+    cursor: pointer;
+    background: transparent;
+    border:0;                                                                       /*for login and register btn*/
+    outline: none;
+    position: relative;
+    color: #fff;
+
+}
+.toggle-btn:active{
+    color: #000;
+}
+#btn{
+    top: 0;
+    left: 0;
+    position: absolute;
+    width: 110px;                                                        /*for btn effect*/
+    height: 100%;
+    background: linear-gradient(to right,#4B2E1F , #4B2E1F );
+    border-radius: 20px;
+    transition: .5s;
+}
+
+.input-group{
+    top: 100px;
+    position: absolute;                                                                      /*for login structure form design*/
+    width: 200px;
+    transition: .5s;
+}
+.input-field{
+    width: 100%;
+    padding: 10px 0;
+    margin: 5px 0; 
+    box-shadow: 11px 1px 20px black;
+    border-left: 3px solid #999;                                                                           /*for input type designing*/
+    border-right: 3px solid #999;
+    border-top: 1px solid #999;
+    border-bottom: 1px solid #999;
+    border-radius: 120px;
+    outline: none;
+    background: none;
+    color: white;
+    padding-left: 15px;
+    
+
+}
+::placeholder{
+    color: white;text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-left: 15px;
+
+}
+.submit-btn{
+    width: 85%;
+    padding: 10px 30px;
+    cursor: pointer;
+    display: block;
+    margin: auto;                                                                                      /*for submit button design*/
+    background: linear-gradient(to right, #4B2E1F ,#4B2E1F);
+    border: 0;
+    outline: none;
+    border-radius: 30px;
+
+}
+.check-box{
+    margin: 30px 10px 30px 0;                                                                           /*for checkbox*/     
+
+}
+span{
+    color: white;
+    font-size: 12px;                                                                                    /*checkbox span design*/
+    bottom: 68px;
+    position: absolute;
+
+}
+#login{
+    left: 50px;                                                                                        /*for seperation of login and registration form*/
+}
+
+#register{
+    left: 450px;                                                                                      /*for seperation of login and registration form*/
+}

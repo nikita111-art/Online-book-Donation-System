@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0%;
+    
+}
+
+/* Navbar Container */
+.navbar {
+    position: relative;
+    display: inline-block;
+}
+
+/* Profile Button */
+.dropbtn {
+    background-color: #007BFF;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Dropdown Menu Styling */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 100;
+    overflow: hidden;
+}
+
+/* Dropdown Menu Items */
+.dropdown-content a {
+    color: black;
+    padding: 12px 15px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Remove Border for Last Item */
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+/* Hover Effect */
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show Dropdown When Clicked */
+.show {
+    display: block;
+}
+
+
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1; /* Keeps video behind other content */
+}
+
+#bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures video covers entire area */
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(51, 51, 51, 0.7); /* Semi-transparent background */
+    padding: 1rem 2rem;
+    position: relative;
+    z-index: 1; /* Layers header above the video */
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* Space between items */
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem; /* Add some padding for better hit area */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.nav-links a:hover {
+    background-color: #555; /* Change background on hover */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.container {
+    width: 800px;
+    margin: 100px auto;
+    padding: 18px;
+    background: #F5E1C0;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.slider {
+    position: relative;
+    overflow: hidden;
+    height: 200px; /* Set a height for the slider */
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.slide.active {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.indicators {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.indicator {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin: 0 5px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+}
+
+.indicator.active {
+    background: #4B2E1F;
+}
+footer {
+    margin-top: 15%;
+        
+    background: rgba(41, 28, 28, 0.7); /* Semi-transparent background */
+    padding: 2%;
+    
+
+    
+}

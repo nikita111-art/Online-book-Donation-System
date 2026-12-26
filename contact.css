@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+  
+    margin: 0;
+}
+.signup{
+    background-color: #F5E1C0;
+    color: black;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 10px;
+    cursor: pointer;
+    padding: 8px;
+    margin-left: 7px;
+}
+.video-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1; /* Keeps video behind other content */
+}
+
+#bg-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures video covers entire area */
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(41, 28, 28, 0.7); /* Semi-transparent background */
+    padding: 1rem 2rem;
+    position: relative;
+    z-index: 1; /* Layers header above the video */
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px; /* Space between items */
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.5rem 1rem; /* Add some padding for better hit area */
+    transition: background-color 0.3s; /* Smooth transition */
+}
+
+.nav-links a:hover {
+    background-color: #555; /* Change background on hover */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.cart{
+    text-decoration: none;
+    font-size: 30px;
+    color: #4B2E1F;
+    margin-right: 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    
+    width : 60% ;
+   margin-top: 5%;
+    
+    margin-left: 20%;
+    background-color: #f5e1c0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+}
+
+/* Contact Form Styling */
+.contact-form {
+    flex: 1;
+    padding: 20px;
+    border-right: 2px solid #f5e1c0;
+    color: #000;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #4B2E1F;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #4B2E1F;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background-color: #4B2E1F;
+}
+
+/* Reach Us Styling */
+.reach-us {
+    flex: 1;
+    padding: 40px;
+    color: #000;
+}
+
+.reach-us h2 {
+    margin-bottom: 20px;
+    color: #4B2E1F;
+}
+
+.reach-us p {
+    margin-bottom: 15px;
+}
+
+.reach-us strong {
+    font-weight: bold;
+}
+
+.map {
+    margin-top: 20px;
+}
+
+.map h3 {
+    margin-bottom: 10px;
+}
+/* Navbar Container */
+.navbar {
+    position: relative;
+    display: inline-block;
+}
+
+/* Profile Button */
+.dropbtn {
+    background-color: #007BFF;
+    color: black;
+    padding: 12px 18px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* Dropdown Menu Styling */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 100;
+    overflow: hidden;
+}
+
+/* Dropdown Menu Items */
+.dropdown-content a {
+    color: black;
+    padding: 12px 15px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Remove Border for Last Item */
+.dropdown-content a:last-child {
+    border-bottom: none;
+}
+
+/* Hover Effect */
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Show Dropdown When Clicked */
+.show {
+    display: block;
+}
+
